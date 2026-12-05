@@ -1,8 +1,8 @@
 {
   "action": "verified-three-platform-release",
   "requested_by": "user",
-  "request_date": "2026-11-26",
-  "revision": 28,
-  "source_base_commit": "b5b021878d35e6184ddb7fa3ae38516935462919",
-  "note": "Owner-authorized demonstration beta from current main. Preserve the existing fleet movement, five-tab options, campaign, multiplayer, fixed simulation, Android signing identity and updater behavior. Repair the Android menu acceptance taps to the actual five-tab Voice minus/plus controls (125,455 and 530,455); keep the 95%/100% behavior assertions and all required runtime/install/update/save-retention checks. Build and publish fresh Windows MSI, Linux ZIP and retained-signer Android APK after the existing functional gates pass. No new performance refactors, no draft counted as latest, no retagging or signing-key rotation. Read back public prerelease assets, source and updater manifest."
+  "request_date": "2026-12-05",
+  "revision": 29,
+  "source_base_commit": "043911cf757a9cb56a5d5ed33335076529b92c5c",
+  "note": "Owner-requested final GitHub release pass. Build the current reviewed main with the established Linux ZIP, Windows MSI, and signed Android APK pipeline. Keep the existing native launch, multiplayer, installed updater, and signed upgrade gates and preserve signing identity. Publish a new prerelease only after those gates pass."
 }
